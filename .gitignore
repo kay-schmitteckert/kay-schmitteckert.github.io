@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+tmp/
+test-results/
+playwright-report/
+# The supplied CV contains private contact details. Only publish public/cv/.
+/Kay_Schmitteckert_CV.pdf
